@@ -6,11 +6,13 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
 <header class="navbar">
     <div class="nav-left">
         <img src="swiggy.jpg" class="logo">
         <h3>Swiggy</h3>
+        <input type="text" id="search"placeholder="Search Restaurant"onkeyup="searchRestaurant()">
     </div>
 
     <div class="nav-center">
@@ -21,7 +23,9 @@
 
     <div class="nav-right">
         <a href="#">Sign In</a>
-        <a class="cart" href="#">Cart</a>
+        <a class="cart" href="#">
+            Cart (<span id="cart-count">0</span>)
+        </a>
     </div>
 </header>
 
@@ -138,6 +142,6 @@
     <p>&copy; 2025 Swiggy Limited</p>
   </div>
 </footer>
-
+<script src="script.js"></script>
 </body>
 </html>
